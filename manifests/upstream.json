@@ -1,0 +1,88 @@
+{
+  "integrator": "JJGCY",
+  "repository": "https://github.com/JJGCY/ai-ppt-toolkit",
+  "note": "This manifest lists all audited MIT / Apache-2.0 upstream open-source projects fetched by scripts/fetch-upstream.ps1. No upstream source code is committed into this Git repository.",
+  "upstreamProjects": [
+    {
+      "id": "ppt-master",
+      "name": "PPT Master",
+      "author": "Hugo He",
+      "repo": "https://github.com/hugohe3/ppt-master",
+      "archiveUrl": "https://github.com/hugohe3/ppt-master/archive/refs/heads/main.zip",
+      "license": "MIT",
+      "edition": ["lite", "pro"],
+      "type": "skill",
+      "extractMap": [
+        { "from": "ppt-master-main/skills/ppt-master", "to": "skills/ppt-master" }
+      ]
+    },
+    {
+      "id": "ppt-mcp",
+      "name": "ppt-mcp",
+      "author": "ykuwai",
+      "repo": "https://github.com/ykuwai/ppt-mcp",
+      "archiveUrl": "https://github.com/ykuwai/ppt-mcp/archive/refs/heads/main.zip",
+      "license": "MIT",
+      "edition": ["lite", "pro"],
+      "type": "mcp-server",
+      "extractMap": [
+        { "from": "ppt-mcp-main", "to": "mcp-servers/ppt-mcp" }
+      ]
+    },
+    {
+      "id": "baoyu-skills",
+      "name": "Baoyu Skills (Selected PPT & Visual Skills)",
+      "author": "Jim Liu",
+      "repo": "https://github.com/JimLiu/baoyu-skills",
+      "archiveUrl": "https://github.com/JimLiu/baoyu-skills/archive/refs/heads/main.zip",
+      "license": "MIT",
+      "edition": ["lite", "pro"],
+      "type": "skill",
+      "extractMap": [
+        { "from": "baoyu-skills-main/skills/baoyu-slide-deck", "to": "skills/baoyu-slide-deck", "copyRootLicense": "baoyu-skills-main/LICENSE" },
+        { "from": "baoyu-skills-main/skills/baoyu-infographic", "to": "skills/baoyu-infographic", "copyRootLicense": "baoyu-skills-main/LICENSE" },
+        { "from": "baoyu-skills-main/skills/baoyu-image-gen", "to": "skills/baoyu-image-gen", "copyRootLicense": "baoyu-skills-main/LICENSE" }
+      ]
+    },
+    {
+      "id": "pptx-anthropic",
+      "name": "Anthropic PPTX Skill",
+      "author": "Anthropic",
+      "repo": "https://github.com/anthropics/skills",
+      "archiveUrl": "https://github.com/anthropics/skills/archive/refs/heads/main.zip",
+      "license": "Apache-2.0",
+      "edition": ["lite", "pro"],
+      "type": "skill",
+      "extractMap": [
+        { "from": "skills-main/skills/pptx", "to": "skills/pptx-anthropic" }
+      ]
+    },
+    {
+      "id": "marp-mcp",
+      "name": "Marp MCP",
+      "author": "masaki39",
+      "repo": "https://github.com/masaki39/marp-mcp",
+      "archiveUrl": "https://github.com/masaki39/marp-mcp/archive/refs/heads/main.zip",
+      "license": "MIT",
+      "edition": ["pro"],
+      "type": "mcp-server-and-skill",
+      "extractMap": [
+        { "from": "marp-mcp-main", "to": "mcp-servers/marp-mcp" },
+        { "from": "marp-mcp-main/skills/marp", "to": "skills/marp", "copyRootLicense": "marp-mcp-main/LICENSE" }
+      ]
+    },
+    {
+      "id": "next-ai-draw-io-mcp",
+      "name": "Next AI Draw.io MCP Server",
+      "author": "DayuanJiang",
+      "repo": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "archiveUrl": "https://github.com/DayuanJiang/next-ai-draw-io/archive/refs/heads/main.zip",
+      "license": "Apache-2.0",
+      "edition": ["pro"],
+      "type": "mcp-server",
+      "extractMap": [
+        { "from": "next-ai-draw-io-main/packages/mcp-server", "to": "mcp-servers/next-ai-draw-io-mcp", "copyRootLicense": "next-ai-draw-io-main/LICENSE" }
+      ]
+    }
+  ]
+}

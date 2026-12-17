@@ -1,0 +1,19 @@
+# Upstream projects are fetched dynamically via scripts/fetch-upstream.ps1
+# and are NOT committed into this integration repository.
+skills/
+mcp-servers/
+.tmp-upstream/
+dist-releases/
+
+# Local runtime & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.local
+node_modules/
+本机已生成的MCP配置.txt
+*.log
+.DS_Store
+Thumbs.db

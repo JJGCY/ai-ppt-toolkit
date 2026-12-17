@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "ppt-mcp": {
+      "command": "<替换为你本机ppt-mcp的路径>\\.venv\\Scripts\\ppt-mcp.exe",
+      "args": [],
+      "env": {
+        "PPT_TOOL_MODE": "catalog",
+        "PPT_DOWNLOAD_TIMEOUT": "15",
+        "PPT_AUTO_DISMISS_DIALOG": "false"
+      }
+    },
+    "marp-mcp": {
+      "command": "npx",
+      "args": ["-y", "@masaki39/marp-mcp@latest"]
+    },
+    "drawio": {
+      "command": "npx",
+      "args": ["-y", "@next-ai-drawio/mcp-server@latest"]
+    }
+  }
+}

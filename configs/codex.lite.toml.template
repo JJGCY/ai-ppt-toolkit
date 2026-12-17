@@ -1,0 +1,11 @@
+# 适用于 OpenAI Codex (%USERPROFILE%\.codex\config.toml) — 轻量精锐版
+[mcp_servers.ppt-mcp]
+command = "<替换为你本机ppt-mcp的路径>\\.venv\\Scripts\\ppt-mcp.exe"
+args = []
+
+[mcp_servers.ppt-mcp.env]
+PPT_TOOL_MODE = "catalog"
+PPT_DOWNLOAD_TIMEOUT = "15"
+PPT_AUTO_DISMISS_DIALOG = "false"
+# 若 Codex 在 Windows 上提示找不到系统 DLL，可取消下一行注释：
+# SYSTEMROOT = "C:\\Windows"
